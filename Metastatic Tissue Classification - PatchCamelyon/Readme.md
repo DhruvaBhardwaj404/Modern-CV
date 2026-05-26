@@ -1,0 +1,1 @@
+These networks are fine-tuned/trained for <b>Metastatic Tissue Classification - PatchCamelyon<b>

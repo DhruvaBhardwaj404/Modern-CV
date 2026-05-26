@@ -1,0 +1,1 @@
+This code is for fine tuning Dino for foggy image-type of vehicle detection task

@@ -1,0 +1,11 @@
+torch
+torchvision
+transformers
+Pillow
+tqdm
+pycocotools
+matplotlib
+ultralytics
+PyYAML
+numpy
+pandas

@@ -1,0 +1,1 @@
+This code is for training Yolov8 for foggy image type of vehicle detection task
